@@ -97,14 +97,14 @@ The main database entities include:
 
 Category               Technology
 
-Frontend               React.js
-UI Styling.            CSS / Bootstrap
-Backend                Python (Django)
-API                    Django REST Framework
-Database               PostgreSQL
-AI Integration         Google Gemini API
-UI/UX Design.          Figma
-Diagram Design         Draw.io
+Frontend               React.js,,,
+UI Styling.            CSS / Bootstrap,,,
+Backend                Python (Django),,,
+API                    Django REST Framework,,,
+Database               PostgreSQL,,,
+AI Integration         Google Gemini API,,,
+UI/UX Design.          Figma,,,
+Diagram Design         Draw.io,,,
 Version Control.       Git & GitHub
 
 
@@ -114,10 +114,14 @@ Home Page → Registration → Login → Student Dashboard → Feature Selection
 
  ## 9.Repository Structure
 
-frontend/ – Frontend development
+frontend/ – Frontend development 
+
 backend/ – Backend and API development
+
 database/ – Database design
+
 documentation/ – Project documentation and Diagrams
+
 README.md – Project overview
 
 
@@ -138,11 +142,11 @@ README.md – Project overview
 
 Week                Planned Activities
 
-Week 06             Backend Development & Database Setup
-Week 07             Frontend Development & UI Implementation
-Week 08             Core Features Development
-Week 09             AI Integration
-Week 10             Feature Completion & System Integration
+Week 06             Backend Development & Database Setup,,,,,
+Week 07             Frontend Development & UI Implementation,,,,,,,,
+Week 08             Core Features Development,,,,,,
+Week 09             AI Integration,,,,,,,
+Week 10             Feature Completion & System Integration,,,,,,
 Week 11             Testing, Debugging & Deployment
 
 
