@@ -17,39 +17,44 @@ Many university students and fresh graduates face difficulties finding suitable 
 
 FuturePath AI aims to address these challenges through AI-powered internship matching, CV analysis, skill assessment, and personalized career guidance.
 
-## 3. Project Objectives
+## 3.Key Features
 
-The main objectives of FuturePath AI are:
+AI-Powered Internship Matching
+AI-Based CV Analysis
+Smart Skill Gap Analysis
+Personalized Learning Roadmap
+AI Career Guidance Assistant
+Internship Application Tracking
+Student Profile Management
+Internship Search and Filtering
+Internship Eligibility Checker
+AI Interview Preparation
+Personalized Job Role Suggestions
+Skill Development Resource Suggestions
+Application Deadline Notifications
 
-- Recommend suitable internships based on students' skills and interests.
-- Analyze students' CVs and suggest improvements.
-- Identify skill gaps and recommend ways to improve them.
-- Generate personalized learning roadmaps.
-- Provide AI-based career guidance.
-- Help students track their internship applications.
-- Check internship eligibility.
-- Support interview preparation.
-- Suggest suitable job roles and learning resources.
-- Notify students about upcoming internship deadlines.
 
-## 4. Key Features
 
-- **AI-Powered Internship Matching** – Recommends suitable internships based on student profiles.
-- **AI-Based CV Analysis** – Analyzes CVs and provides improvement suggestions.
-- **Smart Skill Gap Analysis** – Identifies missing skills required for career goals.
-- **Personalized Learning Roadmap** – Generates customized learning plans.
-- **AI Career Guidance Assistant** – Provides personalized career advice.
-- **Internship Application Tracking** – Tracks application progress and status.
-- **Internship Eligibility Checker** – Evaluates eligibility for internship opportunities.
-- **AI Interview Preparation** – Provides interview questions and preparation tips.
-- **Personalized Job Role Suggestions** – Recommends suitable career paths.
-- **Learning Resource Recommendations** – Suggests useful courses and tutorials.
-- **Internship Deadline Notifications** – Reminds students about upcoming deadlines.
+## 4. User Interfaces & UI/UX Design
+
+The platform consists of two main interfaces: Student Panel and Admin Panel.
+The UI/UX design includes 11 screens:
+Landing / Home Page
+Login Page
+Registration Page
+Student Dashboard
+Student Profile
+Internship Search
+AI CV Analysis
+Skill Gap & Learning Roadmap
+AI Career Assistant
+Application Tracking
+Admin Panel
+
 
 ## 5. User Roles
 
 ### Student
-
 Students can:
 
 - Register and Login.
@@ -64,7 +69,6 @@ Students can:
 - Prepare for Interviews.
 
 ### Admin
-
 Administrators can:
 
 - Manage Student Accounts.
@@ -91,14 +95,33 @@ The main database entities include:
 
 ## 7. Technology Stack
 
-| Category | Technology |
-|---|---|
-| Frontend | React.js |
-| Backend | Python (Django) |
-| Database | PostgreSQL |
-| AI Integration | Google Gemini API |
+Category               Technology
 
-## 8. Team Members
+Frontend               React.js
+UI Styling.            CSS / Bootstrap
+Backend                Python (Django)
+API                    Django REST Framework
+Database               PostgreSQL
+AI Integration         Google Gemini API
+UI/UX Design.          Figma
+Diagram Design         Draw.io
+Version Control.       Git & GitHub
+
+
+## 8.Student User Flow
+
+Home Page → Registration → Login → Student Dashboard → Feature Selection → User Input → AI Processing → Personalized Results → Internship Application → Application Tracking → Logout
+
+ ## 9.Repository Structure
+
+frontend/ – Frontend development
+backend/ – Backend and API development
+database/ – Database design
+documentation/ – Project documentation and Diagrams
+README.md – Project overview
+
+
+## 10. Team Members
 
 | No. | Name |
 |---|---|
@@ -110,7 +133,21 @@ The main database entities include:
 **Department:** Computer Science and Engineering (CSE)  
 **Team Name:** CSE4104-7A-T07
 
-## 9. Project Status
+
+## 11.Development Roadmap
+
+Week                Planned Activities
+
+Week 06             Backend Development & Database Setup
+Week 07             Frontend Development & UI Implementation
+Week 08             Core Features Development
+Week 09             AI Integration
+Week 10             Feature Completion & System Integration
+Week 11             Testing, Debugging & Deployment
+
+
+
+## 12. Project Status
 
 Currently in the planning and initial development stage.
 
