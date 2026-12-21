@@ -1,0 +1,151 @@
+.login-page {
+  min-height: 100vh;
+  background: #f2eefa;
+}
+
+/* Header and logo */
+
+.auth-header {
+  background: white;
+  padding: 18px 6%;
+}
+
+.auth-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 800;
+  color: #302746;
+  text-decoration: none;
+}
+
+.auth-logo-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  background: #e8dff7;
+  color: #7550c6;
+  border-radius: 8px;
+}
+
+/* Login card */
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  padding: 40px 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 45px 38px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px #30274618;
+}
+
+.login-card h1 {
+  text-align: center;
+  color: #302746;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #827a93;
+  margin-bottom: 35px;
+}
+
+/* Form inputs */
+
+.login-card form label {
+  display: block;
+  font-size: 14px;
+  color: #302746;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.login-card input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ded8eb;
+  border-radius: 7px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-card input:focus {
+  border-color: #7550c6;
+}
+
+/* Remember username */
+
+.login-options {
+  margin-bottom: 24px;
+}
+
+.login-card .remember-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #827a93;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* Login button */
+
+.submit-login {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background: #7550c6;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.submit-login:hover {
+  background: #6442b5;
+}
+
+.submit-login:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* Create account link */
+
+.signup-text {
+  margin-top: 28px;
+  text-align: center;
+  color: #827a93;
+  font-size: 13px;
+}
+
+.signup-text a {
+  color: #7550c6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Error message */
+
+.login-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
