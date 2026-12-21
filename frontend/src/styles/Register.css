@@ -1,0 +1,132 @@
+.register-page {
+  min-height: 100vh;
+  background: #f2eefa;
+}
+
+/* Registration container */
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+  padding: 40px 20px;
+}
+
+/* Registration card */
+
+.register-card {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  padding: 35px 42px;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px #30274618;
+}
+
+.register-card h1 {
+  text-align: center;
+  color: #302746;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  text-align: center;
+  color: #827a93;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Two-column form */
+
+.register-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 20px;
+}
+
+.register-field {
+  margin-bottom: 20px;
+}
+
+.register-field label {
+  display: block;
+  color: #302746;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.register-field input,
+.register-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ded8eb;
+  border-radius: 7px;
+  font-size: 14px;
+  background: white;
+  color: #302746;
+  outline: none;
+}
+
+.register-field input:focus,
+.register-field select:focus {
+  border-color: #7550c6;
+}
+
+.register-field input::placeholder {
+  color: #9993a7;
+}
+
+/* Create account button */
+
+.create-account-btn {
+  width: 100%;
+  padding: 14px;
+  background: #7550c6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-account-btn:hover {
+  background: #6442b5;
+}
+
+.create-account-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* Success message */
+
+.register-success {
+  padding: 20px;
+  background: #e4f5ef;
+  color: #267c60;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.register-success a {
+  display: inline-block;
+  margin-top: 16px;
+  color: #7550c6;
+  font-weight: 600;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+  .register-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .register-card {
+    padding: 25px 20px;
+  }
+}
