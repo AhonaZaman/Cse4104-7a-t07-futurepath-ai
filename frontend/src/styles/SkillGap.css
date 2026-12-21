@@ -1,0 +1,107 @@
+.skillgap-page h1 {
+  font-size: 28px;
+  color: #302746;
+  margin-bottom: 25px;
+}
+
+/* Skill gap cards */
+
+.skillgap-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  border-left: 4px solid #7550c6;
+  box-shadow: 0 4px 18px #30274612;
+  margin-bottom: 22px;
+}
+
+.skillgap-card.teal {
+  border-left-color: #35a49a;
+}
+
+.skillgap-card h3 {
+  color: #302746;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.skillgap-card p {
+  color: #827a93;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+/* Career goal selection */
+
+.skillgap-card select {
+  width: 100%;
+  max-width: 450px;
+  padding: 12px 16px;
+  background: white;
+  color: #302746;
+  border: 1px solid #ded8eb;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+.skillgap-card select:focus {
+  border-color: #7550c6;
+}
+
+/* Current and missing skills */
+
+.skillgap-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.skillgap-card ul,
+.skillgap-card ol {
+  padding-left: 24px;
+}
+
+.skillgap-card li {
+  color: #827a93;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+/* Skill match progress bar */
+
+.skill-match {
+  margin-top: 22px;
+}
+
+.skill-match strong {
+  color: #7550c6;
+  font-size: 15px;
+}
+
+.match-bar {
+  width: 100%;
+  height: 10px;
+  background: #e8dff7;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.match-fill {
+  height: 100%;
+  background: #35a49a;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* Responsive design */
+
+@media (max-width: 700px) {
+  .skillgap-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

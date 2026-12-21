@@ -158,3 +158,66 @@ Currently in the planning and initial development stage.
 
 **FuturePath AI**  
 *Helping Students Find Opportunities and Build Their Future.*
+
+## Frontend Development Progress - Week 07
+
+### Frontend Technology Stack
+- React.js
+- Vite
+- CSS and Bootstrap
+- React Router DOM
+- Axios
+- React Icons
+- JWT Authentication
+
+### Implemented Pages
+- Landing Page
+- Login and Registration
+- Student Dashboard
+- Student Profile
+- Internship Search and Filtering
+- Skill Gap Analysis
+- CV Analysis Interface
+- AI Assistant Interface
+- Application Tracking Interface
+- Admin Dashboard Preview
+
+### Integrated Functionalities
+- User Registration and Login
+- Student Profile Management
+- Internship API Integration
+- Dynamic Dashboard Data
+- Skill-based Internship Matching
+- Protected Routes and Logout
+- Form Validation
+- Responsive Layout
+
+### Under Development
+- Google Gemini AI Integration
+- AI-based CV Scoring
+- Real Application Tracking
+- Live Admin Dashboard Statistics
+
+### Run Frontend
+
+cd frontend
+npm ci
+npm run dev
+
+Frontend URL: http://localhost:5173
+
+### Run Backend
+
+Activate the Python virtual environment, then run:
+
+cd backend
+python manage.py runserver
+
+Backend URL: http://127.0.0.1:8000
+
+### Build Verification
+
+npm run build
+
+The frontend production build has been tested successfully.
+
